@@ -18,3 +18,5 @@ Quant/Algorithm trading resources with an emphasis on Machine Learning.
 
 * [Awesome Quant](https://github.com/wilsonfreitas/awesome-quant) A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance).
 
+* [Pine Script strategies, backtested](https://github.com/xozxro/pine-strategies-backtested) Open-source Pine v6 strategies with plain rules and daily-bar results, losing ones included.
+
